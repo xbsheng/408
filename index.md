@@ -30,17 +30,17 @@ features:
   - title: 数据结构
     details: 线性表、栈与队列、串、树与二叉树、图、查找、排序。
     link: /data-structure/
-    linkText: 查看大纲
+    linkText: 进入笔记
   - title: 计算机组成原理
     details: 计算机系统概述、数据的表示与运算、存储系统、指令系统、CPU、总线与 I/O。
     link: /computer-organization/
-    linkText: 查看大纲
+    linkText: 进入笔记
   - title: 操作系统
     details: 概述、进程与线程、内存管理、文件管理、输入输出管理。
     link: /operating-system/
-    linkText: 查看大纲
+    linkText: 进入笔记
   - title: 计算机网络
     details: 体系结构、物理层、数据链路层、网络层、传输层、应用层。
     link: /computer-network/
-    linkText: 查看大纲
+    linkText: 进入笔记
 ---

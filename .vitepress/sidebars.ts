@@ -64,7 +64,7 @@ function subjectSidebar(name: string, dir: string): DefaultTheme.SidebarItem[] {
   return [
     {
       text: name,
-      items: [{ text: '章节总览', link: `/${dir}/` }],
+      items: [{ text: '章节导读与视频分 P', link: `/${dir}/` }],
     },
   ]
 }
